@@ -1,6 +1,12 @@
 # how 2 alms
 
-health regeneration is reduced to 0.02 health per second. when hunger and thirst is above 3/4ths, you regenerate health.
+health regeneration is reduced to 0.02 health per second. when hunger and thirst is above 3/4ths, you regenerate health. doing some quick math, that means you regenerate **half a heart every 50 seconds.** always be aware of that.
+
+you will notice a thirst bar above your hunger bar. you will need to drink water to sustain yourself. you're given apples, berries, and water bowls when you first spawn in for a reason-- all of them give you water back when used. thirst, by default, drains 10% slower than hunger, but it is also biome-dependent. dry, hot biomes will increase the thirst drain rate, while cold, wet biomes will have little to no effect.
+
+at the center of your HUD, you see your core temperature. this is how cold/hot your player is. blue is cold, orange is hot, bigger number is bad. to the right of your HUD is the world temperature. you can get a number readout of the actual temperature if you have a thermometer, otherwise, it is a relative estimate. the habitable range is between 50F and 100F. if you prefer celsius, you can change the readout in the options menu, by clicking the CS button. 
+
+## basics
 
 to begin: you need to gather gravel and find flint. if you have god awful luck, you can craft 3 blocks of gravel in your crafting grid to get 2 pieces of flint. you'll want to bash these rocks on other rocks to get flint shards.
 
@@ -33,3 +39,5 @@ to make a campfire, you'll need a fire starter, a log, and some tinder. you shou
 ![javaw_2NJgJVeTzl](https://github.com/falfalos/a-little-more-survival/assets/133551066/e2257a9f-e016-457a-a9a6-b69c0a65da18)
 ![javaw_SdAoQRpHEe](https://github.com/falfalos/a-little-more-survival/assets/133551066/c3667c88-4896-4a7e-ba21-3bef2e34d8e8)
 ![javaw_89rIERlBBt](https://github.com/falfalos/a-little-more-survival/assets/133551066/8de7ef62-497c-48f5-ac0b-005c5fa041d4)
+
+congratulations, you've got your best source of health regeneration for the foreseeable future. place 4 clay bricks on the campfire, let them smelt, and convert the now 4 brick-bricks into a brick block. place it down, right click it with your pickaxe, and now you have a brick furnace. you cannot use a vanilla furnace, and that is because you must light a furnace first with a fire starter or any fire-starting tool to begin the cooking process.
