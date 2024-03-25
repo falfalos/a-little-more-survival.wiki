@@ -12,6 +12,7 @@ stick a flint shard on a stick to make a flint knife. congrats, you have a weapo
 you can now slash at the grass for plant fiber and straw. currently, straw is mostly decorative, but it can be made into rope, which is useful for adventuring. 3 plant fiber in your crafting grid makes plant string, which is what you should be gathering first. if you're having bad luck gathering plant fiber from cutting grass, you can craft your knife and a flower or sapling to gather some plant fiber.
 
 you'll want to craft an axe next, following by a pickaxe and shovel.
+
 ![javaw_TskNdBbkpc](https://github.com/falfalos/a-little-more-survival/assets/133551066/1331ce9f-f06f-48ff-9327-c75f90b85b26)
 ![javaw_A5Z0sAAQN9](https://github.com/falfalos/a-little-more-survival/assets/133551066/5a73c09e-36e0-40b6-8742-e796c6cacec8)
 ![javaw_c7yHvcywAV](https://github.com/falfalos/a-little-more-survival/assets/133551066/04481f97-82c8-4c1b-895b-b98fa8810c2d)
