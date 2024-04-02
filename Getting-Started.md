@@ -39,3 +39,5 @@ to make a campfire, you'll need a fire starter, a log, and some tinder. you shou
 ![javaw_89rIERlBBt](https://github.com/falfalos/a-little-more-survival/assets/133551066/8de7ef62-497c-48f5-ac0b-005c5fa041d4)
 
 congratulations, you've got your best source of health regeneration for the foreseeable future. place 4 clay bricks on the campfire, let them smelt, and convert the now 4 brick-bricks into a brick block. place it down, right click it with your pickaxe, and now you have a brick furnace. you cannot use a vanilla furnace, and that is because you must light a furnace first with a fire starter or any fire-starting tool to begin the cooking process.
+
+you may have already noticed a few things after playing for a bit. armor and tools do not suffer durability damage when used. they only lose durability when you die. approximately 90% + 25 points of durability is lost on death, which breaks most items. diamond/netherite tier items do not break immediately, and so do bows and crossbows, so you have a chance to repair those items.
